@@ -5,7 +5,7 @@ function responseError(data, fallback) {
   if (data?.detail) return JSON.stringify(data.detail);
   return fallback;
 }
-
+//
 async function readResponse(response) {
   const body = await response.text();
   try { return JSON.parse(body); } catch { return { detail: body || "Empty server response" }; }
