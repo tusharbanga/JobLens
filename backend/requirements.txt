@@ -13,4 +13,5 @@ python-docx==1.1.2
 groq==0.15.0
 razorpay==1.4.2
 joblib==1.5.3
-scikit-learn==1.2.2; python_version < "3.14"
+scikit-learn==1.5.2
+setuptools==70.3.0

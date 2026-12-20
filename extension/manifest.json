@@ -4,8 +4,8 @@
   "version": "1.7.0",
   "description": "Analyze selected job posting text with JobLens.",
   "permissions": ["storage", "activeTab", "scripting"],
-  "host_permissions": ["https://fake-job-api-xeuu.onrender.com/*", "https://fake-job-api-xeuu.onrender.com/*", "https://fake-job.vercel.app/*"],
-  "content_security_policy": {"extension_pages": "script-src 'self'; object-src 'self'; frame-src https://fake-job.vercel.app"},
+  "host_permissions": ["https://fake-job-main.onrender.com/*", "https://fake-job-main.onrender.com/*", "https://job-lensai.vercel.app/*"],
+  "content_security_policy": {"extension_pages": "script-src 'self'; object-src 'self'; frame-src https://job-lensai.vercel.app"},
   "background": {"service_worker": "background.js", "type": "module"},
   "action": {"default_popup": "popup.html", "default_title": "JobLens"},
   "content_scripts": [{"matches": ["<all_urls>"], "js": ["content.js"], "run_at": "document_idle"}]
