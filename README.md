@@ -10,6 +10,8 @@
 
 </div>
 
+![JobLens Chrome extension showing a 95% Likely Genuine assessment and role details alongside a Google Cloud job listing on LinkedIn](./public/1.png)
+
 JobLens brings two questions into the same browser panel. **What does this job actually require?** And **which of those skills appear in my résumé?** Highlight a listing with the Chrome extension or paste it into the web app. JobLens extracts the role details, explains potential scam signals, and shows the skills behind your match score.
 
 ## Try an example
